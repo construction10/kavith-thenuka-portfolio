@@ -49,3 +49,18 @@ IF SAVE FAILS
 
 NOTE
 This is a plain HTML, CSS and JavaScript website using the Supabase JavaScript client CDN. No framework is required. An internet connection is required for Supabase and the client library.
+
+
+SEO FILES ADDED
+---------------
+- index.html: title, meta description, canonical URL, robots directives, Open Graph, Twitter Card and Person structured data.
+- sitemap.xml: sitemap for the public homepage.
+- robots.txt: allows public pages and asks crawlers not to index admin.html.
+- favicon.svg: browser tab icon.
+- og-image.png: social sharing preview image.
+
+After uploading all files to the GitHub repository root, check these URLs:
+https://construction10.github.io/kavith-thenuka-portfolio/robots.txt
+https://construction10.github.io/kavith-thenuka-portfolio/sitemap.xml
+
+SEO does not guarantee a Google ranking. Submit the sitemap in Google Search Console after verifying the site.

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://construction10.github.io/kavith-thenuka-portfolio/sitemap.xml
