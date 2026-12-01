@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#080b14"><title>Portfolio Admin | Kavith Thenuka</title><link rel="stylesheet" href="admin.css"></head>
+<body>
+<div class="admin-shell">
+  <aside class="sidebar"><a class="brand" href="index.html">KT<span>.</span> <small>ADMIN</small></a><div class="side-label">MANAGEMENT</div>
+    <button class="side-link active" data-tab="profile">◉ <span>Profile & Home</span></button>
+    <button class="side-link" data-tab="about">▤ <span>About Me</span></button>
+    <button class="side-link" data-tab="skills">✳ <span>Skills</span></button>
+    <button class="side-link" data-tab="services">◇ <span>Services</span></button>
+    <button class="side-link" data-tab="projects">▣ <span>Projects</span></button>
+    <button class="side-link" data-tab="journey">⌁ <span>Experience & Education</span></button>
+    <button class="side-link" data-tab="contact">✉ <span>Contact & Social</span></button>
+    <div class="sidebar-bottom"><a href="index.html" target="_blank">↗ View website</a><button id="logoutBtn">Log out</button></div>
+  </aside>
+  <main class="admin-main">
+    <header class="topbar"><div><p class="overline">PERSONAL WEBSITE CONTROL</p><h1>Dashboard</h1></div><span class="admin-pill">● SECURE ADMIN</span></header>
+    <section id="loginScreen" class="login-wrap"><div class="login-card"><div class="login-mark">KT<span>.</span></div><p class="overline">WELCOME BACK</p><h2>Admin sign in</h2><p class="muted">Enter your local admin password to edit your portfolio.</p><form id="loginForm"><label>Email address</label><input id="adminEmail" type="email" placeholder="Admin email" autocomplete="username" required><label>Password</label><input id="adminPassword" type="password" placeholder="Enter password" autocomplete="current-password" required><button class="primary-btn" type="submit">Open dashboard →</button><p class="error" id="loginError"></p></form><p class="hint">Sign in using the admin email and password created in Supabase Authentication.</p></div></section>
+    <section id="dashboardScreen" class="dashboard" hidden>
+      <div class="welcome-row"><div><h2 id="welcomeTitle">Welcome, Kavith!</h2><p class="muted">Update your details below, then save your changes.</p></div><div class="action-row"><button class="outline-btn" id="exportBtn">↓ Backup data</button><button class="outline-btn" id="importBtn">↑ Restore data</button><input type="file" id="importFile" accept="application/json" hidden><button class="primary-btn" id="saveBtn">Save changes</button></div></div>
+      <div class="notice">Changes are saved to your Supabase database and become visible to website visitors.</div>
+      <div id="tab-profile" class="tab-panel active">
+        <div class="panel-heading"><h2>Profile & Home</h2><p>These details appear in your homepage hero section.</p></div>
+        <div class="form-grid"><div class="field"><label>Full name</label><input data-field="name"></div><div class="field"><label>Professional title</label><input data-field="role"></div><div class="field"><label>Short initials</label><input data-field="initials" maxlength="3"></div><div class="field"><label>Availability message</label><input data-field="availability"></div><div class="field full"><label>Short introduction</label><textarea data-field="intro" rows="3"></textarea></div></div>
+      </div>
+      <div id="tab-about" class="tab-panel"><div class="panel-heading"><h2>About Me</h2><p>Tell visitors who you are and what you want to achieve.</p></div><div class="form-grid"><div class="field full"><label>About headline</label><textarea data-field="aboutHeadline" rows="3"></textarea></div><div class="field full"><label>About description</label><textarea data-field="aboutBody" rows="4"></textarea></div><div class="field"><label>Small heading / tagline</label><input data-field="tagline"></div><div class="field"><label>Goal / short line</label><input data-field="goal"></div></div></div>
+      <div id="tab-skills" class="tab-panel"><div class="panel-heading"><h2>Skills</h2><p>Add or remove skills and set a level from 0 to 100.</p></div><div id="skillsEditor" class="repeat-list"></div><button class="add-btn" data-add="skills">+ Add skill</button></div>
+      <div id="tab-services" class="tab-panel"><div class="panel-heading"><h2>Services</h2><p>List the services you can provide.</p></div><div id="servicesEditor" class="repeat-list"></div><button class="add-btn" data-add="services">+ Add service</button></div>
+      <div id="tab-projects" class="tab-panel"><div class="panel-heading"><h2>Projects</h2><p>Add your work, a project image URL and live website link.</p></div><div id="projectsEditor" class="repeat-list"></div><button class="add-btn" data-add="projects">+ Add project</button></div>
+      <div id="tab-journey" class="tab-panel"><div class="panel-heading"><h2>Experience & Education</h2><p>Add your work experience, courses and education.</p></div><h3 class="subheading">Experience</h3><div id="experienceEditor" class="repeat-list"></div><button class="add-btn" data-add="experience">+ Add experience</button><h3 class="subheading second">Education</h3><div id="educationEditor" class="repeat-list"></div><button class="add-btn" data-add="education">+ Add education</button></div>
+      <div id="tab-contact" class="tab-panel"><div class="panel-heading"><h2>Contact & Social Links</h2><p>Set your real email, phone number and social profiles.</p></div><div class="form-grid"><div class="field"><label>Email address</label><input data-field="email" type="email"></div><div class="field"><label>Phone number</label><input data-field="phone"></div><div class="field full"><label>Contact message</label><textarea data-field="contactText" rows="2"></textarea></div></div><h3 class="subheading">Social media</h3><div id="socialsEditor" class="repeat-list"></div><button class="add-btn" data-add="socials">+ Add social link</button></div>
+      <div class="bottom-actions"><span id="saveStatus">Your changes are not saved yet.</span><button class="primary-btn" id="saveBtnBottom">Save changes</button></div>
+    </section>
+  </main>
+</div><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="admin.js"></script></body></html>

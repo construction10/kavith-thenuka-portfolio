@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kavith Thenuka — Web Developer. Explore my skills, projects and get in touch.">
+  <meta name="theme-color" content="#080b14">
+  <title>Kavith Thenuka | Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-glow glow-one"></div><div class="background-glow glow-two"></div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home" aria-label="Home">KT<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a class="nav-link active" href="#home">Home</a><a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a><a class="nav-link" href="#services">Services</a>
+        <a class="nav-link" href="#projects">Projects</a><a class="nav-link" href="#journey">Journey</a>
+        <a class="nav-link" href="#contact">Contact</a><a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero container section" id="home">
+      <div class="hero-copy reveal">
+        <div class="availability"><span class="status-dot"></span><span id="availabilityText">Available for opportunities</span></div>
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1><span id="heroName">Kavith<br><span>Thenuka.</span></span></h1>
+        <h2>I'm a <span class="gradient-text" id="heroRole">Web Developer</span></h2>
+        <p class="hero-description" id="heroIntro">I create modern, clean and engaging websites that help bring ideas to life. Welcome to my little corner of the internet.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span>↗</span></a><a class="button button-secondary" href="#contact">Contact me</a></div>
+        <div class="social-row" id="socialLinks"><span>FIND ME ON</span></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
+        <div class="profile-card glass-card">
+          <div class="card-top"><span>✳</span><span>PORTFOLIO / <span id="yearLabel">2026</span></span></div>
+          <div class="avatar-art" id="avatarArt"><div class="avatar-halo"></div><div class="avatar-initials" id="avatarInitials">KT</div><span class="floating-chip chip-code">&lt;/&gt; Code</span><span class="floating-chip chip-design">✦ Create</span></div>
+          <div class="profile-card-bottom"><div><strong id="cardName">Kavith Thenuka</strong><small id="cardRole">Web Developer</small></div><span class="card-arrow">↗</span></div>
+        </div>
+        <div class="orbit-note note-top">DESIGN <span>✦</span> DEVELOP</div><div class="orbit-note note-bottom">BUILDING FOR THE WEB</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+    <section class="section container" id="about">
+      <div class="section-heading reveal"><p class="eyebrow">01 / A LITTLE INTRODUCTION</p><h2>More than just<br><span class="gradient-text">writing code.</span></h2></div>
+      <div class="about-grid"><div class="about-text glass-card reveal"><p class="large-copy" id="aboutHeadline">I'm Kavith Thenuka, a web developer who enjoys turning ideas into useful and beautiful digital experiences.</p><p id="aboutBody">I love learning new things, solving problems and building websites that look great on every screen. This portfolio is where I'll share my journey and the projects I create.</p><a class="text-link" href="#contact">Let's work together <span>↗</span></a></div>
+      <div class="about-stat glass-card reveal"><span class="stat-icon">✳</span><strong id="aboutTagline">Curious<br>by nature.</strong><p id="aboutGoal">Always learning. Always building.</p><div class="stat-line"></div><span class="stat-label">MY DEVELOPER MINDSET</span></div></div>
+    </section>
+    <section class="section container" id="skills"><div class="section-heading reveal"><p class="eyebrow">02 / WHAT I WORK WITH</p><h2>Tools of my<br><span class="gradient-text">trade.</span></h2></div><div class="skills-grid" id="skillsGrid"></div></section>
+    <section class="section container" id="services"><div class="section-heading reveal"><p class="eyebrow">03 / HOW I CAN HELP</p><h2>What I <span class="gradient-text">do.</span></h2></div><div class="skills-grid" id="servicesGrid"></div></section>
+    <section class="section container" id="projects"><div class="section-heading section-heading-row reveal"><div><p class="eyebrow">04 / SELECTED WORK</p><h2>Things I've<br><span class="gradient-text">built.</span></h2></div><span class="section-side-note">A few projects from my journey</span></div><div class="projects-grid" id="projectsGrid"></div></section>
+    <section class="section container" id="journey"><div class="section-heading reveal"><p class="eyebrow">05 / MY JOURNEY</p><h2>Learning & <span class="gradient-text">growing.</span></h2></div><div class="journey-grid"><div><h3 class="journey-title">Experience</h3><div id="experienceList" class="timeline"></div></div><div><h3 class="journey-title">Education</h3><div id="educationList" class="timeline"></div></div></div></section>
+    <section class="section container" id="contact"><div class="contact-panel glass-card reveal"><div class="contact-copy"><p class="eyebrow">06 / GET IN TOUCH</p><h2>Have an idea?<br><span class="gradient-text">Let's build it.</span></h2><p id="contactText">Have a project in mind or just want to say hello? Send me a message.</p><a class="email-link" id="emailLink" href="mailto:your-email@example.com">your-email@example.com <span>↗</span></a><p class="contact-detail" id="phoneText"></p></div>
+      <form class="contact-form" id="contactForm"><label for="visitorName">Your name</label><input id="visitorName" name="name" type="text" placeholder="Enter your name" required><label for="visitorEmail">Your email</label><input id="visitorEmail" name="email" type="email" placeholder="Enter your email" required><label for="visitorMessage">Your message</label><textarea id="visitorMessage" name="message" rows="4" placeholder="Tell me about your idea..." required></textarea><button class="button button-primary form-button" type="submit">Send with email <span>↗</span></button><p class="form-hint" id="formHint">This opens your email app with the message ready to send.</p></form></div></section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><a class="logo" href="#home">KT<span>.</span></a><p id="footerText">Designed & built by Kavith Thenuka.</p><a href="#home" class="back-top">BACK TO TOP ↑</a></div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="script.js"></script>
+</body></html>
